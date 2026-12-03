@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "751032299467",
+    "firebase_url": "https://jj-messenger-xxxxx-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "jj-messenger-xxxxx",
+    "storage_bucket": "jj-messenger-xxxxx.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:751032299467:android:fcfb5b3b1e38ffb4e1904e",
+        "android_client_info": {
+          "package_name": "com.jj.messenger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAs92R_SOSFJ6jbWfHd7QZACRYV4DkIj9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
